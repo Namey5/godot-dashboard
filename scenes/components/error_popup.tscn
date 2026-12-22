@@ -1,11 +1,11 @@
-[gd_scene load_steps=3 format=3 uid="uid://bjrednjg8v7ps"]
+[gd_scene format=3 uid="uid://bjrednjg8v7ps"]
 
-[ext_resource type="Script" path="res://scripts/components/error_popup.gd" id="1_ctpkt"]
+[ext_resource type="Script" uid="uid://rjahby2nqipn" path="res://scripts/components/error_popup.gd" id="1_ctpkt"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_e5bdc"]
 font_size = 20
 
-[node name="ErrorPopup" type="PanelContainer" node_paths=PackedStringArray("title", "message", "button")]
+[node name="ErrorPopup" type="PanelContainer" unique_id=1248536709 node_paths=PackedStringArray("title", "message", "button")]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -16,38 +16,38 @@ title = NodePath("CenterContainer/PanelContainer/MarginContainer/VBoxContainer/T
 message = NodePath("CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Message")
 button = NodePath("CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Button")
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=664678900]
 layout_mode = 2
 
-[node name="PanelContainer" type="PanelContainer" parent="CenterContainer"]
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=540448135]
 layout_mode = 2
 theme_type_variation = &"PanelPopup"
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer" unique_id=1900961228]
 layout_mode = 2
 theme_override_constants/margin_left = 20
 theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer" unique_id=139771642]
 layout_mode = 2
 alignment = 1
 
-[node name="Title" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="Title" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=324513383]
 layout_mode = 2
 text = "ERROR"
 label_settings = SubResource("LabelSettings_e5bdc")
 horizontal_alignment = 1
 
-[node name="Message" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="Message" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1619320094]
 custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
 text = "An error occurred."
 horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="Button" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="Button" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=661564629]
 layout_mode = 2
 mouse_default_cursor_shape = 2
 text = "OK"

@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://dd8r6kxm6xjfq"]
+[gd_scene format=3 uid="uid://dd8r6kxm6xjfq"]
 
-[ext_resource type="Script" path="res://scripts/components/progress_popup.gd" id="1_11y16"]
+[ext_resource type="Script" uid="uid://f76gdhpqjvib" path="res://scripts/components/progress_popup.gd" id="1_11y16"]
 
-[node name="ProgressPopup" type="PanelContainer" node_paths=PackedStringArray("label", "progress_bar")]
+[node name="ProgressPopup" type="PanelContainer" unique_id=1191865055 node_paths=PackedStringArray("label", "progress_bar")]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -12,29 +12,29 @@ script = ExtResource("1_11y16")
 label = NodePath("CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Label")
 progress_bar = NodePath("CenterContainer/PanelContainer/MarginContainer/VBoxContainer/ProgressBar")
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=623426104]
 layout_mode = 2
 
-[node name="PanelContainer" type="PanelContainer" parent="CenterContainer"]
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=381218026]
 layout_mode = 2
 theme_type_variation = &"PanelPopup"
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer" unique_id=1050630358]
 layout_mode = 2
 theme_override_constants/margin_left = 20
 theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer" unique_id=1877709976]
 layout_mode = 2
 alignment = 1
 
-[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=663127018]
 layout_mode = 2
 text = "Installing..."
 horizontal_alignment = 1
 
-[node name="ProgressBar" type="ProgressBar" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="ProgressBar" type="ProgressBar" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1908420489]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2

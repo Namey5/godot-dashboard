@@ -1,23 +1,23 @@
-[gd_scene load_steps=4 format=3 uid="uid://8p78682lntjv"]
+[gd_scene format=3 uid="uid://8p78682lntjv"]
 
-[ext_resource type="Script" path="res://scripts/components/path_selector.gd" id="1_luud3"]
+[ext_resource type="Script" uid="uid://cij50eegqbmpn" path="res://scripts/components/path_selector.gd" id="1_luud3"]
 [ext_resource type="Texture2D" uid="uid://dnnaxanmbahvo" path="res://icons/PNG/White/1x/menuList.png" id="2_bpckc"]
 [ext_resource type="Texture2D" uid="uid://2eyrehlue6s2" path="res://icons/PNG/White/1x/open.png" id="3_bt2uy"]
 
-[node name="PathSelector" type="HBoxContainer" node_paths=PackedStringArray("text_field", "browse_button", "open_button")]
+[node name="PathSelector" type="HBoxContainer" unique_id=1740059377 node_paths=PackedStringArray("text_field", "browse_button", "open_button")]
 size_flags_horizontal = 3
 script = ExtResource("1_luud3")
 text_field = NodePath("LineEdit")
 browse_button = NodePath("BrowseButton")
 open_button = NodePath("OpenButton")
 
-[node name="LineEdit" type="LineEdit" parent="."]
+[node name="LineEdit" type="LineEdit" parent="." unique_id=1322193094]
 custom_minimum_size = Vector2(360, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 clear_button_enabled = true
 
-[node name="BrowseButton" type="Button" parent="."]
+[node name="BrowseButton" type="Button" parent="." unique_id=2017460402]
 layout_mode = 2
 tooltip_text = "Browse..."
 mouse_default_cursor_shape = 2
@@ -25,7 +25,7 @@ theme_override_constants/icon_max_width = 32
 icon = ExtResource("2_bpckc")
 icon_alignment = 1
 
-[node name="OpenButton" type="Button" parent="."]
+[node name="OpenButton" type="Button" parent="." unique_id=1765438444]
 layout_mode = 2
 tooltip_text = "Open in File Manager."
 mouse_default_cursor_shape = 2
