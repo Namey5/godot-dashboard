@@ -11,6 +11,9 @@ const PLATFORM_ASSET_REGEXES := {
 	"Linux.x86_32": "(.+x11\\.32\\.zip)|(.+linux\\.x86_32\\.zip)",
 	"Linux.arm64": "(.+linux\\.arm64\\.zip)",
 	"Linux.arm32": "(.+linux\\.arm32\\.zip)",
+	"Windows.x86_64": "(.+win64\\.exe\\.zip)",
+	"Windows.x86_32": "(.+win32\\.exe\\.zip)",
+	"Windows.arm64": "(.+windows_arm64\\.exe\\.zip)",
 	# TODO: implement other platforms as needed.
 }
 

@@ -8,6 +8,9 @@ const PLATFORM_BINARY_REGEXES := {
 	"Linux.x86_32": "(.+x11\\.32)|(.+linux\\.x86_32)",
 	"Linux.arm64": "(.+linux\\.arm64)",
 	"Linux.arm32": "(.+linux\\.arm32)",
+	"Windows.x86_64": "(.+win64\\.exe)",
+	"Windows.x86_32": "(.+win32\\.exe)",
+	"Windows.arm64": "(.+windows_arm64\\.exe)",
 	# TODO: implement other platforms as needed.
 }
 
