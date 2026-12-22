@@ -7,13 +7,10 @@ Features:
  - Launch or uninstall local versions of Godot.
  - ...that's about it.
 
-This is not meant to replace other Godot version managers. I had been using [Godot Manager](https://github.com/eumario/godot-manager) 
-personally, but ran into some issues and honestly just wanted something a bit simpler so created my own.
-At some point I might add centralised project management, but for now each install launches you directly into the official project manager
-which I think is good enough.
+This is not meant to replace other Godot version managers. I had been using [Godot Manager](https://github.com/eumario/godot-manager) personally, but ran into some issues and honestly just wanted something a bit simpler so created my own.
+At some point I might add centralised project management, but for now each install launches you directly into the official project manager which I think is good enough.
 
-Currently only supports `Linux/x86_64`, however other platforms should be trivially supportable by just extending the OS/architecture 
-RegEx matrices in [download_model.gd](scripts/models/download_model.gd#L9) and [install_model.gd](scripts/models/install_model.gd#L6).
+Currently only tested on `Linux/x86_64` - other Linux and Windows architectures are theoretically supported, and other platforms should be trivially supportable by just extending the OS/architecture RegEx matrices in [download_model.gd](scripts/models/download_model.gd#L9) and [install_model.gd](scripts/models/install_model.gd#L6).
 
 Made using Godot 4.3
 
