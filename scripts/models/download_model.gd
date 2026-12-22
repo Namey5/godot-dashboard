@@ -7,11 +7,17 @@ signal install_completed(success: bool)
 const RELEASE_LIST_URL := "https://api.github.com/repos/godotengine/godot/releases?per_page={page_size}&page={page_id}"
 const PLATFORM_ID_FORMAT := "{os}.{arch}"
 const PLATFORM_ASSET_REGEXES := {
-	# I'm on Linux.x86_64, so implement others as needed.
 	"Linux.x86_64": "(.+x11\\.64\\.zip)|(.+linux\\.x86_64\\.zip)",
+	"Linux.x86_32": "(.+x11\\.32\\.zip)|(.+linux\\.x86_32\\.zip)",
+	"Linux.arm64": "(.+linux\\.arm64\\.zip)",
+	"Linux.arm32": "(.+linux\\.arm32\\.zip)",
+	# TODO: implement other platforms as needed.
 }
 
-static var platform_id := PLATFORM_ID_FORMAT.format({"os": OS.get_name(), "arch": Engine.get_architecture_name()})
+static var platform_id := PLATFORM_ID_FORMAT.format({
+	"os": OS.get_name(),
+	"arch": Engine.get_architecture_name(),
+})
 static var platform_asset_regex := RegEx.create_from_string(PLATFORM_ASSET_REGEXES[platform_id])
 
 @export var results_per_page := 10
@@ -86,6 +92,9 @@ func _on_next_page_fetched(
 		
 		var has_required_asset := false
 		for asset in release.assets:
+			if asset.name.contains("mono"):
+				# TODO: support mono.
+				continue
 			if platform_asset_regex.search(asset.name) != null:
 				has_required_asset = true
 				break

@@ -4,8 +4,11 @@ extends Node
 
 const PLATFORM_ID_FORMAT := "{os}.{arch}"
 const PLATFORM_BINARY_REGEXES := {
-	# I'm on Linux.x86_64, so implement others as needed.
 	"Linux.x86_64": "(.+x11\\.64)|(.+linux\\.x86_64)",
+	"Linux.x86_32": "(.+x11\\.32)|(.+linux\\.x86_32)",
+	"Linux.arm64": "(.+linux\\.arm64)",
+	"Linux.arm32": "(.+linux\\.arm32)",
+	# TODO: implement other platforms as needed.
 }
 
 static var platform_id := PLATFORM_ID_FORMAT.format({
