@@ -10,6 +10,7 @@ corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
 
 [resource]
+AcceptDialog/constants/buttons_min_width = 120
 BoxContainer/constants/separation = 10
 Foldout/base_type = &"CheckButton"
 Foldout/constants/icon_max_width = 32

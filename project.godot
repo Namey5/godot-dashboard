@@ -22,6 +22,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 Config="*res://scripts/config.gd"
+Utils="*uid://c0ao7l87d3n8s"
 
 [display]
 

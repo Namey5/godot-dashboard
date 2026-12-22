@@ -54,20 +54,24 @@ layout_mode = 1
 
 [node name="AcceptDialog" type="AcceptDialog" parent="." unique_id=1511957079]
 disable_3d = true
+oversampling_override = 1.0
 initial_position = 2
 size = Vector2i(400, 200)
 unresizable = true
-force_native = true
+borderless = true
+popup_window = true
 min_size = Vector2i(400, 200)
 max_size = Vector2i(1280, 720)
 dialog_autowrap = true
 
 [node name="ConfirmationDialog" type="ConfirmationDialog" parent="." unique_id=842255330]
 disable_3d = true
+oversampling_override = 1.0
 initial_position = 2
 size = Vector2i(400, 200)
 unresizable = true
-force_native = true
+borderless = true
+popup_window = true
 min_size = Vector2i(400, 200)
 max_size = Vector2i(1280, 720)
 dialog_autowrap = true
