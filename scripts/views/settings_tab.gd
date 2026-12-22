@@ -2,7 +2,6 @@ class_name SettingsTab
 extends ScrollContainer
 
 
-@export var icon: Texture2D
 @export var install_path: PathSelector
 @export var temp_path: PathSelector
 @export var reset_button: Button
@@ -10,10 +9,6 @@ extends ScrollContainer
 
 
 func _ready() -> void:
-	var tab_container := get_parent_control() as TabContainer
-	if tab_container != null:
-		tab_container.set_tab_icon(get_index(), icon)
-	
 	Config.load_config()
 	reset()
 

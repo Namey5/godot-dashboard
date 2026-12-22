@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://5461o8s23g0a"]
 
 [ext_resource type="PackedScene" uid="uid://c8ipld8xjki0s" path="res://scenes/components/engine_list.tscn" id="1_dnn2p"]
-[ext_resource type="Script" uid="uid://c5i5u1vktfvhv" path="res://scripts/views/engines_tab.gd" id="1_ftrdj"]
 [ext_resource type="Script" uid="uid://7y48giks1cw" path="res://scripts/controllers/download_controller.gd" id="2_76avd"]
 [ext_resource type="Script" uid="uid://dfqykqwihr65s" path="res://scripts/models/download_model.gd" id="2_634fe"]
 [ext_resource type="Script" uid="uid://dp1q7cajmkmf3" path="res://scripts/controllers/install_controller.gd" id="3_ntuo6"]
@@ -18,8 +17,6 @@ anchor_bottom = 1.0
 offset_bottom = 56.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_ftrdj")
-icon = ExtResource("4_8ugra")
 metadata/_tab_index = 0
 
 [node name="InstallController" type="Node" parent="." unique_id=629866865 node_paths=PackedStringArray("model", "view")]
