@@ -14,10 +14,6 @@ signal item_inner_button_pressed(item: EngineView)
 var _item_views: Array[EngineView] = []
 
 
-func _ready() -> void:
-	clear_items()
-
-
 func clear_items() -> void:
 	for view in _item_views:
 		view.queue_free()

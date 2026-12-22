@@ -8,7 +8,10 @@ const PLATFORM_BINARY_REGEXES := {
 	"Linux.x86_64": "(.+x11\\.64)|(.+linux\\.x86_64)",
 }
 
-static var platform_id := PLATFORM_ID_FORMAT.format({"os": OS.get_name(), "arch": Engine.get_architecture_name()})
+static var platform_id := PLATFORM_ID_FORMAT.format({
+	"os": OS.get_name(),
+	"arch": Engine.get_architecture_name(),
+})
 static var platform_binary_regex := RegEx.create_from_string(PLATFORM_BINARY_REGEXES[platform_id])
 
 var _installed_engines := []
