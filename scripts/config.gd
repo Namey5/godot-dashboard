@@ -4,7 +4,10 @@ extends Node
 const PATH := "user://config.cfg"
 const SECTION := "Config"
 const DEFAULT_INSTALL_DIR := "user://engines"
-const DEFAULT_TEMP_DIR := "user://temp"
+static var DEFAULT_TEMP_DIR := "user://temp" if OS.get_temp_dir().is_empty() else "%s/%s" % [
+	OS.get_temp_dir(),
+	ProjectSettings.get_setting("application/config/name"),
+]
 
 var install_dir: String:
 	get:
@@ -14,6 +17,7 @@ var install_dir: String:
 
 var temp_dir: String:
 	get:
+		OS.get_temp_dir()
 		return _file.get_value(SECTION, "temp_dir", DEFAULT_TEMP_DIR)
 	set(value):
 		_file.set_value(SECTION, "temp_dir", value)
