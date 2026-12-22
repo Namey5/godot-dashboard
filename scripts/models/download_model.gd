@@ -184,8 +184,12 @@ func _on_release_downloaded(
 		FileAccess.set_unix_permissions(
 			path,
 			FileAccess.UNIX_READ_OWNER
-				| FileAccess.UNIX_WRITE_OWNER
+				| FileAccess.UNIX_READ_GROUP
+				| FileAccess.UNIX_READ_OTHER
 				| FileAccess.UNIX_EXECUTE_OWNER
+				| FileAccess.UNIX_EXECUTE_GROUP
+				| FileAccess.UNIX_EXECUTE_OTHER
+				| FileAccess.UNIX_WRITE_OWNER
 		)
 
 	zip_reader.close()
