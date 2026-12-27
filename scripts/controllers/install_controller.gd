@@ -19,6 +19,8 @@ func _on_installed_engines_item_main_button_pressed(item: EngineView) -> void:
 	var binary := ProjectSettings.globalize_path(item.model.binary_path as String)
 	if OS.create_process(binary, []) == -1:
 		Interface.instance.show_error("ERROR", "Failed to launch %s" % item.model.name)
+	elif Config.exit_on_launch:
+		get_tree().quit()
 
 
 func _on_installed_engines_item_inner_button_pressed(item: EngineView) -> void:

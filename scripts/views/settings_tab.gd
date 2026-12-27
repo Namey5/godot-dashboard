@@ -4,6 +4,7 @@ extends ScrollContainer
 
 @export var install_path: PathSelector
 @export var temp_path: PathSelector
+@export var exit_on_launch: CheckButton
 @export var reset_button: Button
 @export var save_button: Button
 
@@ -21,6 +22,7 @@ func restore_defaults() -> void:
 func reset() -> void:
 	install_path.path = Config.install_dir
 	temp_path.path = Config.temp_dir
+	exit_on_launch.button_pressed = Config.exit_on_launch
 
 
 func save() -> void:
@@ -37,6 +39,8 @@ func save() -> void:
 		temp_path.path = Config.temp_dir
 	else:
 		Config.temp_dir = temp_path.path
+
+	Config.exit_on_launch = exit_on_launch.button_pressed
 
 	var err := Config.save_config()
 	if err != OK:

@@ -9,6 +9,7 @@ static var DEFAULT_TEMP_DIR := "user://temp" if OS.get_temp_dir().is_empty() els
 	ProjectSettings.get_setting("application/config/name"),
 ]
 
+
 var install_dir: String:
 	get:
 		return _file.get_value(SECTION, "install_dir", DEFAULT_INSTALL_DIR)
@@ -21,6 +22,12 @@ var temp_dir: String:
 		return _file.get_value(SECTION, "temp_dir", DEFAULT_TEMP_DIR)
 	set(value):
 		_file.set_value(SECTION, "temp_dir", value)
+
+var exit_on_launch: bool:
+	get:
+		return _file.get_value(SECTION, "exit_on_launch", true)
+	set(value):
+		_file.set_value(SECTION, "exit_on_launch", value)
 
 var _file := ConfigFile.new()
 
