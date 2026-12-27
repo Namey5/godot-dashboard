@@ -3,6 +3,46 @@
 [ext_resource type="Texture2D" uid="uid://dkoenxyfug1fh" path="res://icons/PNG/White/1x/down.png" id="1_xy2tv"]
 [ext_resource type="Texture2D" uid="uid://cs7v7p2ryp1lp" path="res://icons/PNG/White/1x/up.png" id="2_5ya17"]
 
+[sub_resource type="DPITexture" id="DPITexture_2pn01"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><rect width=\"30\" height=\"14\" x=\"1\" y=\"1\" fill=\"#fff\" fill-opacity=\".75\" rx=\"7\"/><circle cx=\"24\" cy=\"8\" r=\"5\" fill=\"#1a1a1a\"/></svg>
+"
+base_scale = 2.0
+
+[sub_resource type="DPITexture" id="DPITexture_tbeor"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><rect width=\"30\" height=\"14\" x=\"1\" y=\"1\" fill=\"#fff\" fill-opacity=\".37\" rx=\"7\"/><circle cx=\"24\" cy=\"8\" r=\"5\" fill=\"#1a1a1a\" fill-opacity=\".5\"/></svg>
+"
+base_scale = 2.0
+
+[sub_resource type="DPITexture" id="DPITexture_mk0s6"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><rect width=\"30\" height=\"14\" x=\"1\" y=\"1\" fill=\"#fff\" fill-opacity=\".37\" rx=\"7\"/><circle cx=\"8\" cy=\"8\" r=\"5\" fill=\"#1a1a1a\" fill-opacity=\".5\"/></svg>
+"
+base_scale = 2.0
+
+[sub_resource type="DPITexture" id="DPITexture_5kxjo"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><rect width=\"30\" height=\"14\" x=\"1\" y=\"1\" fill=\"#fff\" fill-opacity=\".75\" rx=\"7\"/><circle cx=\"8\" cy=\"8\" r=\"5\" fill=\"#1a1a1a\"/></svg>
+"
+base_scale = 2.0
+
+[sub_resource type="DPITexture" id="DPITexture_g7fvb"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><g fill-opacity=\".5\"><rect width=\"30\" height=\"14\" x=\"1\" y=\"1\" fill=\"#1a1a1a\" rx=\"7\"/><circle cx=\"8\" cy=\"8\" r=\"5\" fill=\"#fff\"/></g></svg>
+"
+base_scale = 2.0
+
+[sub_resource type="DPITexture" id="DPITexture_tpf0h"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><g fill-opacity=\".25\"><rect width=\"30\" height=\"14\" x=\"1\" y=\"1\" fill=\"#1a1a1a\" rx=\"7\"/><circle cx=\"8\" cy=\"8\" r=\"5\" fill=\"#fff\"/></g></svg>
+"
+base_scale = 2.0
+
+[sub_resource type="DPITexture" id="DPITexture_5y56j"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><g fill-opacity=\".25\"><rect width=\"30\" height=\"14\" x=\"1\" y=\"1\" fill=\"#1a1a1a\" rx=\"7\"/><circle cx=\"24\" cy=\"8\" r=\"5\" fill=\"#fff\"/></g></svg>
+"
+base_scale = 2.0
+
+[sub_resource type="DPITexture" id="DPITexture_g4wr8"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><g fill-opacity=\".5\"><rect width=\"30\" height=\"14\" x=\"1\" y=\"1\" fill=\"#1a1a1a\" rx=\"7\"/><circle cx=\"24\" cy=\"8\" r=\"5\" fill=\"#fff\"/></g></svg>
+"
+base_scale = 2.0
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_18bjy"]
 corner_radius_top_left = 8
 corner_radius_top_right = 8
@@ -12,6 +52,14 @@ corner_radius_bottom_left = 8
 [resource]
 AcceptDialog/constants/buttons_min_width = 120
 BoxContainer/constants/separation = 10
+CheckButton/icons/checked = SubResource("DPITexture_2pn01")
+CheckButton/icons/checked_disabled = SubResource("DPITexture_tbeor")
+CheckButton/icons/checked_disabled_mirrored = SubResource("DPITexture_mk0s6")
+CheckButton/icons/checked_mirrored = SubResource("DPITexture_5kxjo")
+CheckButton/icons/unchecked = SubResource("DPITexture_g7fvb")
+CheckButton/icons/unchecked_disabled = SubResource("DPITexture_tpf0h")
+CheckButton/icons/unchecked_disabled_mirrored = SubResource("DPITexture_5y56j")
+CheckButton/icons/unchecked_mirrored = SubResource("DPITexture_g4wr8")
 Foldout/base_type = &"CheckButton"
 Foldout/constants/icon_max_width = 32
 Foldout/icons/checked = ExtResource("1_xy2tv")
