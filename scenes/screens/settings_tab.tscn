@@ -6,13 +6,14 @@
 [ext_resource type="PackedScene" uid="uid://8p78682lntjv" path="res://scenes/components/path_selector.tscn" id="3_cwt4j"]
 [ext_resource type="Texture2D" uid="uid://68nc6pkj0imw" path="res://icons/PNG/White/1x/trashcanOpen.png" id="4_xxbks"]
 
-[node name="Settings" type="ScrollContainer" unique_id=1113027875 node_paths=PackedStringArray("install_path", "temp_path", "exit_on_launch", "reset_button", "save_button")]
+[node name="Settings" type="ScrollContainer" unique_id=1113027875 node_paths=PackedStringArray("version_label", "install_path", "temp_path", "exit_on_launch", "reset_button", "save_button")]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_618is")
+version_label = NodePath("MarginContainer/VBoxContainer/VersionLabel")
 install_path = NodePath("MarginContainer/VBoxContainer/SettingsList/InstallPathSelector")
 temp_path = NodePath("MarginContainer/VBoxContainer/SettingsList/TempPathSelector")
 exit_on_launch = NodePath("MarginContainer/VBoxContainer/SettingsList/ExitOnLaunchToggle")
@@ -28,6 +29,15 @@ size_flags_vertical = 3
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1398515255]
 layout_mode = 2
 alignment = 1
+
+[node name="VersionLabel" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=112556521]
+layout_mode = 2
+resource_access_flags = 1
+bbcode_enabled = true
+text = "[url underline=hover href=https://github.com/Namey5/godot-dashboard][img width=32]res://icons/PNG/White/1x/share1.png[/img]Godot Dashboard - v{version}[/url]"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
 
 [node name="SettingsList" type="GridContainer" parent="MarginContainer/VBoxContainer" unique_id=1273257193]
 layout_mode = 2
@@ -107,6 +117,7 @@ file_mode = 2
 access = 2
 use_native_dialog = true
 
+[connection signal="meta_clicked" from="MarginContainer/VBoxContainer/VersionLabel" to="." method="_open_url"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Buttons/DefaultsButton" to="." method="restore_defaults"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Buttons/ResetButton" to="." method="reset"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Buttons/SaveButton" to="." method="save"]

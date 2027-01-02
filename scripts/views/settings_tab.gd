@@ -2,6 +2,7 @@ class_name SettingsTab
 extends ScrollContainer
 
 
+@export var version_label: RichTextLabel
 @export var install_path: PathSelector
 @export var temp_path: PathSelector
 @export var exit_on_launch: CheckButton
@@ -10,6 +11,10 @@ extends ScrollContainer
 
 
 func _ready() -> void:
+	version_label.text = version_label.text.format({
+		"name": ProjectSettings.get_setting("application/config/name"),
+		"version": ProjectSettings.get_setting("application/config/version"),
+	})
 	Config.load_config()
 	reset()
 
@@ -46,3 +51,7 @@ func save() -> void:
 	if err != OK:
 		push_error("Failed to save config: ", err)
 		Interface.instance.show_error()
+
+
+func _open_url(meta: Variant) -> void:
+	OS.shell_open(str(meta))
